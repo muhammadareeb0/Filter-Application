@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter Application</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="myBtnContainer">
+
+  <button class="btn active" onclick="filterSelection('all')"> Show all</button>
+  <button class="btn" onclick="filterSelection('cars')"> Cars</button>
+  <button class="btn" onclick="filterSelection('animals')"> Animals</button>
+  <button class="btn" onclick="filterSelection('fruits')"> Fruits</button>
+  <button class="btn" onclick="filterSelection('colors')"> Colors</button>
+  <button class="btn" onclick="filterSelection('seafish')"> Sea fish</button>
+</div>
+
+<!-- The filterable elements. Note that some have multiple class names (this can be used if they belong to multiple categories) -->
+<div id="container">
+    <div class="filterDiv all colors">Blue</div>
+ <div class="filterDiv all animals">Lion</div>
+   <div class="filterDiv all seafish">Cod</div>
+    <div class="filterDiv all cars">BMW</div>
+  <div class="filterDiv all colors fruits">Orange</div>
+ <div class="filterDiv all animals">Leopard</div>
+ <div class="filterDiv all seafish">Salmon</div>
+ <div class="filterDiv all cars">Volvo</div>
+  <div class="filterDiv all colors">Red</div>
+ <div class="filterDiv all seafish">Blue Marlin</div>
+  <div class="filterDiv all cars">Honda</div>
+  <div class="filterDiv all colors">Grey</div>
+ <div class="filterDiv all animals">Bear</div>
+  <div class="filterDiv all cars">Ford</div>
+ <div class="filterDiv all seafish">CatFish</div>
+  <div class="filterDiv all colors">Yellow</div>
+    <div class="filterDiv all animals">Cat</div>
+     <div class="filterDiv all cars">Toyota</div>
+  <div class="filterDiv all animals">Dog</div>
+  <div class="filterDiv all fruits">Melon</div>
+ <div class="filterDiv all seafish">Blue Fish</div>
+  <div class="filterDiv all animals">Bull</div>
+  <div class="filterDiv all colors">Peach</div>
+ <div class="filterDiv all seafish">Crab</div>
+  <div class="filterDiv all cars">BYD</div>
+  <div class="filterDiv all animals">Sheep</div>
+<div class="filterDiv all colors">Brown</div>
+  <div class="filterDiv all fruits animals">Kiwi</div>
+ <div class="filterDiv all seafish">Dolphin Fish</div>
+  <div class="filterDiv all fruits">Banana</div>
+ <div class="filterDiv all animals">Python</div>
+  <div class="filterDiv all cars">Mg</div>
+ <div class="filterDiv all seafish">Saw Fish</div>
+  <div class="filterDiv all animals">Goat</div>
+   <div class="filterDiv all colors">Green</div>
+ <div class="filterDiv all seafish">Bluefin Tuna</div>
+   <div class="filterDiv all fruits">Lemon</div>
+<div class="filterDiv all colors">White</div>
+  <div class="filterDiv all animals">Cow</div>
+</div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
